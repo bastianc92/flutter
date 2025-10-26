@@ -1,16 +1,42 @@
 # mi_app_flutter
 
-A new Flutter project.
+Una aplicación Flutter básica que permite ingresar texto y recibir un saludo personalizado. Ideal para practicar widgets, entradas de texto y estructura de proyectos.
 
-## Getting Started
+A basic Flutter app that lets users enter text and receive a personalized greeting. Designed for practicing widgets, text input, and project structure.
 
-This project is a starting point for a Flutter application.
+---
 
-A few resources to get you started if this is your first Flutter project:
+## 🚀 Características principales / Key Features
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+- Entrada de texto con validación  
+  *Text input with validation*
+- Saludo dinámico en pantalla  
+  *Dynamic greeting display*
+- Estructura modular con widgets  
+  *Modular structure using custom widgets*
+- Compatible con Android, iOS, Web y Desktop  
+  *Cross-platform: Android, iOS, Web, and Desktop support*
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+---
+
+## 🛠️ Tecnologías usadas / Technologies
+
+- **Flutter 3.x** — Framework para desarrollo multiplataforma  
+- **Dart** — Lenguaje de programación optimizado para interfaces  
+- **Visual Studio Code** — Editor de código con extensiones para Flutter  
+- **Git & GitHub** — Control de versiones y publicación del proyecto  
+- **PowerShell** — Terminal para navegación y comandos en Windows  
+- **Markdown** — Formato para documentación clara y estructurada
+
+---
+
+## 📦 Instalación / Installation
+
+```bash
+git clone https://github.com/bastianc92/flutter.git
+cd flutter
+flutter pub get
+flutter run
+
+
+
